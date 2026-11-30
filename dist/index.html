@@ -23,7 +23,7 @@
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenOldMincho-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=48" />
+    <link rel="stylesheet" href="./styles.css?v=52" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
@@ -32,11 +32,11 @@
     <header class="site-header shell">
       <a class="brand" href="#top" aria-label="Leonardo Dariva — início">
         <img class="brand-mark" src="./assets/favicon-oh.svg" width="36" height="36" alt="" />
-        <span class="brand-copy">Leonardo Dariva<span>Editor de vídeo</span></span>
+        <span class="brand-copy">Leonardo Dariva<span>Editor de vídeo // <span lang="ja">編集</span></span></span>
       </a>
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#work">Trabalhos <span>作品集</span></a>
-        <a href="#contact">Contato <span>連絡</span></a>
+        <a href="#work">Trabalhos <span lang="ja">作品集</span></a>
+        <a href="#contact">Contato <span lang="ja">連絡</span></a>
       </nav>
       <nav class="language-nav" aria-label="Idioma">
         <a href="./index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português do Brasil" aria-current="page"><img src="./assets/icons/flag-br.svg" alt="" width="16" height="12" /></a>
@@ -49,7 +49,7 @@
         <div class="hero-content">
           <div class="hero-topline">
             <span class="eyebrow"><i></i> Disponível para novos projetos</span>
-            <span class="hero-location">映像 / PORTFÓLIO 2026</span>
+            <span class="hero-location"><span lang="ja">映像</span> // PORTFÓLIO 2026</span>
           </div>
           <p class="hero-intro">Editor de vídeo · Videomaker · Motion Graphics</p>
           <h1 id="hero-title">Edição de vídeo<br /><span class="hero-accent">que faz a diferença.</span></h1>
@@ -65,7 +65,7 @@
 
       <section class="portfolio-section shell" id="work" aria-labelledby="work-title">
         <div class="section-heading">
-          <div><span class="section-number">映像作品</span><h2 id="work-title">Vídeos <span>curtos</span></h2></div>
+          <div><span class="section-number" lang="ja">短編動画</span><h2 id="work-title">Vídeos <span>curtos</span></h2></div>
           <span class="format-label">FORMATO<br /><strong>9:16</strong></span>
         </div>
         <div class="media-grid media-grid-vertical">
@@ -77,8 +77,8 @@
             <span class="media-visual"><img class="media-poster" src="./assets/reel-02-poster.webp" alt="" loading="lazy" /><span class="play-icon" aria-hidden="true">▶</span></span>
             <span class="media-card-footer"><span>Reels · Exclusive Estética Automotiva</span><span aria-hidden="true">▶</span></span>
           </button>
-          <button class="media-card media-card-vertical tone-reel" type="button" aria-label="Reproduzir vídeo de PowerGo" data-title="Reels · PowerGo" data-video="./assets/reel-03.mp4">
-            <span class="media-visual"><img class="media-poster" src="./assets/reel-03-poster.webp" alt="" loading="lazy" /><span class="play-icon" aria-hidden="true">▶</span></span>
+          <button class="media-card media-card-vertical tone-reel" type="button" aria-label="Reproduzir vídeo de PowerGo" data-title="Reels · PowerGo" data-video="./assets/reel-03.mp4" data-silent>
+            <span class="media-visual"><img class="media-poster" src="./assets/reel-03-poster.webp" alt="" loading="lazy" /><span class="audio-ribbon">Áudio removido</span><span class="play-icon" aria-hidden="true">▶</span></span>
             <span class="media-card-footer"><span>Reels · PowerGo</span><span aria-hidden="true">▶</span></span>
           </button>
           <button class="media-card media-card-vertical tone-reel" type="button" aria-label="Reproduzir vídeo de Recigo" data-title="Reels · Recigo" data-video="./assets/reel-04.mp4">
@@ -90,7 +90,7 @@
 
       <section class="portfolio-section shell horizontal-section" aria-labelledby="long-title">
         <div class="section-heading">
-          <div><span class="section-number">映像作品</span><h2 id="long-title">Vídeos <span>longos</span></h2></div>
+          <div><span class="section-number" lang="ja">長編動画</span><h2 id="long-title">Vídeos <span>longos</span></h2></div>
           <span class="format-label">FORMATO<br /><strong>16:9</strong></span>
         </div>
         <div class="media-grid media-grid-horizontal">
@@ -107,7 +107,7 @@
 
       <section class="portfolio-section shell design-section" aria-labelledby="design-title">
         <div class="section-heading">
-          <div><span class="section-number">デザイン</span><h2 id="design-title">Design <span>gráfico</span></h2></div>
+          <div><span class="section-number" lang="ja">デザイン</span><h2 id="design-title">Design <span>gráfico</span></h2></div>
           <span class="format-label">FORMATO<br /><strong>1:1</strong></span>
         </div>
         <div class="media-grid media-grid-square">
@@ -128,7 +128,7 @@
 
       <section class="portfolio-section shell" id="tools" aria-labelledby="tools-title">
         <div class="section-heading">
-          <div><span class="section-number">FERRAMENTAS</span><h2 id="tools-title">Ferramentas <span>com que trabalho</span></h2></div>
+          <div><span class="section-number" lang="ja">使用ツール</span><h2 id="tools-title">Ferramentas <span>com que trabalho</span></h2></div>
         </div>
         <ul class="tools-grid">
           <li class="tool-card">
@@ -152,7 +152,7 @@
 
       <section class="contact-section shell" id="contact" aria-labelledby="contact-title">
         <div class="contact-copy">
-          <span class="section-number">VAMOS CONVERSAR</span>
+          <span class="section-number" lang="ja">連絡</span>
           <h2 id="contact-title"><span>Vamos dar forma</span><em>à sua ideia.</em></h2>
         </div>
         <div class="contact-channels">
@@ -188,7 +188,10 @@
           <p id="dialog-description">Descrição do projeto</p>
         </div>
         <div class="dialog-stage">
-          <video class="dialog-video" controls playsinline preload="metadata" aria-labelledby="dialog-title" hidden></video>
+          <div class="dialog-local-video" hidden>
+            <video class="dialog-video" controls playsinline preload="metadata" aria-labelledby="dialog-title" hidden></video>
+            <span class="audio-ribbon dialog-audio-ribbon" hidden>Áudio removido</span>
+          </div>
           <div class="dialog-youtube" hidden>
             <iframe title="Rafa Carraro · Doeu Doeu (Ao vivo)" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <a href="https://www.youtube.com/watch?v=3-xXrTwabjQ" target="_blank" rel="noopener">Assistir no YouTube</a>
@@ -213,6 +216,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=15"></script>
+    <script src="./script.js?v=16"></script>
   </body>
 </html>

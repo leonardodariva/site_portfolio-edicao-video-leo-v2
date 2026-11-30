@@ -58,6 +58,8 @@ document.querySelectorAll("button.media-card").forEach((card) => {
     dialogDescription.hidden = !description;
     const videoUrl = card.dataset.video;
     dialogVideo.hidden = !videoUrl;
+    dialogVideo.parentElement.hidden = !videoUrl;
+    dialog.querySelector(".dialog-audio-ribbon").hidden = !card.hasAttribute("data-silent");
     const isGallery = card.hasAttribute("data-gallery");
     gallery.hidden = !isGallery;
     dialog.classList.toggle("media-dialog-gallery", isGallery);
