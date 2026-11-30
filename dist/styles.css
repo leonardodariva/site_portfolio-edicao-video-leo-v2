@@ -153,8 +153,8 @@ h2 span { color: var(--accent); }
 .tool-card h3 { margin: 0; font-size: 17px; line-height: 1.2; }
 .tool-card p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
 
-.contact-section { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 440px); gap: var(--section-content-gap); align-items: start; }
-.contact-mark { position: absolute; top: var(--section-padding); right: 0; color: rgba(244, 169, 211, .76); font-family: var(--serif); font-size: 28px; line-height: 1; }
+.contact-section { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, min(58%, 572px)); gap: var(--section-content-gap); align-items: start; }
+.contact-mark { flex: none; color: rgba(244, 169, 211, .76); font-family: var(--serif); font-size: 28px; line-height: 1; }
 .contact-copy h2 { display: grid; gap: .04em; }
 .contact-copy h2 span { color: var(--paper); }
 .contact-copy h2 em { font-size: .72em; line-height: 1; }
@@ -162,7 +162,8 @@ h2 span { color: var(--accent); }
 .icon-chat { --button-icon: url("./assets/icons/chat.svg"); }
 .icon-x { --button-icon: url("./assets/icons/x.svg"); }
 .contact-channels { min-width: 0; margin-block-start: calc(var(--section-label-height) + var(--heading-gap)); padding: var(--section-content-gap); border: 1px solid var(--line); background: rgba(12, 24, 46, .92); }
-.contact-prompt { margin: 0 0 10px; font-family: var(--display); font-size: 24px; font-weight: 400; letter-spacing: .05em; }
+.contact-card-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--grid-gap); margin-bottom: 10px; }
+.contact-prompt { margin: 0; font-family: var(--display); font-size: 36px; font-weight: 400; line-height: 1; letter-spacing: .05em; }
 .contact-links { padding: 0; margin: 0; list-style: none; }
 .contact-links li { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; padding: 12px 0; }
 .contact-links li + li { border-top: 1px solid var(--line); }
@@ -170,7 +171,7 @@ h2 span { color: var(--accent); }
 .contact-links a:hover .contact-handle, .contact-links a:focus-visible .contact-handle { color: var(--paper); text-decoration: underline; }
 .contact-links .button-icon { flex-basis: 17px; height: 17px; color: var(--blossom); }
 .contact-handle { margin-left: auto; color: var(--muted); overflow-wrap: anywhere; }
-.copy-email { position: relative; min-height: 38px; padding: 7px 12px 7px 33px; border: 1px solid #6589cf; border-radius: 6px; background: #2a54a4; color: #fff; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.copy-email { position: relative; min-height: 38px; padding: 7px 12px 7px 33px; border: 1px solid #6589cf; border-radius: 0; background: #2a54a4; color: #fff; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; white-space: nowrap; }
 .copy-email::before, .copy-email::after { content: ""; position: absolute; left: 13px; top: calc(50% - 7px); width: 9px; height: 11px; border: 1px solid currentColor; border-radius: 2px; }
 .copy-email::after { transform: translate(3px, 3px); background: inherit; }
 .copy-email:hover, .copy-email:focus-visible { background: #345fb3; border-color: var(--blossom); }
