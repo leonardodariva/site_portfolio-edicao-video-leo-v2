@@ -23,7 +23,7 @@
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenOldMincho-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=46" />
+    <link rel="stylesheet" href="./styles.css?v=48" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
@@ -51,7 +51,7 @@
             <span class="eyebrow"><i></i> Disponível para novos projetos</span>
             <span class="hero-location">映像 / PORTFÓLIO 2026</span>
           </div>
-          <p class="hero-intro">Editor de vídeo · Animador gráfico · Designer gráfico</p>
+          <p class="hero-intro">Editor de vídeo · Videomaker · Motion Graphics</p>
           <h1 id="hero-title">Edição de vídeo<br /><span class="hero-accent">que faz a diferença.</span></h1>
           <div class="hero-bottom">
             <p class="hero-summary">Transformo suas ideias em vídeos profissionais, com ritmo, personalidade e uma linguagem visual alinhada ao seu projeto.</p>
@@ -88,17 +88,17 @@
         </div>
       </section>
 
-      <section class="portfolio-section shell horizontal-section" aria-labelledby="long-title" hidden>
+      <section class="portfolio-section shell horizontal-section" aria-labelledby="long-title">
         <div class="section-heading">
           <div><span class="section-number">映像作品</span><h2 id="long-title">Vídeos <span>longos</span></h2></div>
           <span class="format-label">FORMATO<br /><strong>16:9</strong></span>
         </div>
         <div class="media-grid media-grid-horizontal">
-          <button class="media-card media-card-horizontal tone-copper" type="button" aria-label="Abrir demonstração de vídeo longo 01" data-title="Vídeo longo 01" data-description="Demonstração de vídeo no formato horizontal 16:9, usado em filmes, entrevistas e peças institucionais.">
-            <span class="media-visual"><span class="horizontal-sun"></span><span class="media-word">HISTÓRIA<br />EM MOVIMENTO</span><span class="media-corner">16:9 / EXEMPLO</span></span>
-            <span class="media-card-footer"><span>Demonstração / vídeo longo</span><span aria-hidden="true">▶</span></span>
+          <button class="media-card media-card-horizontal tone-reel" type="button" aria-label="Reproduzir Rafa Carraro · Doeu Doeu (Ao vivo)" data-title="Rafa Carraro · Doeu Doeu (Ao vivo)" data-description="Captação de vídeo e edição por Leonardo Dariva." data-youtube="3-xXrTwabjQ">
+            <span class="media-visual"><img class="media-poster" src="./assets/rafa-carraro-doeu-doeu.jpg" alt="" loading="lazy" /><span class="play-icon" aria-hidden="true">▶</span></span>
+            <span class="media-card-footer"><span>Rafa Carraro · Doeu Doeu (Ao vivo)</span><span aria-hidden="true">▶</span></span>
           </button>
-          <button class="media-card media-card-horizontal tone-blue" type="button" aria-label="Abrir demonstração de vídeo longo 02" data-title="Vídeo longo 02" data-description="Demonstração de vídeo no formato horizontal 16:9.">
+          <button class="media-card media-card-horizontal tone-blue" type="button" hidden aria-label="Abrir demonstração de vídeo longo 02" data-title="Vídeo longo 02" data-description="Demonstração de vídeo no formato horizontal 16:9.">
             <span class="media-visual"><span class="horizontal-bars"></span><span class="media-word">RITMO<br />LENTO</span><span class="media-corner">16:9 / EXEMPLO</span></span>
             <span class="media-card-footer"><span>Demonstração / vídeo longo</span><span aria-hidden="true">▶</span></span>
           </button>
@@ -189,6 +189,10 @@
         </div>
         <div class="dialog-stage">
           <video class="dialog-video" controls playsinline preload="metadata" aria-labelledby="dialog-title" hidden></video>
+          <div class="dialog-youtube" hidden>
+            <iframe title="Rafa Carraro · Doeu Doeu (Ao vivo)" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=3-xXrTwabjQ" target="_blank" rel="noopener">Assistir no YouTube</a>
+          </div>
           <div class="dialog-gallery" hidden>
             <div class="gallery-pages" tabindex="0" role="group" aria-label="Páginas do mídia kit">
               <img src="./assets/midia-kit-pagina-1.webp" width="1600" height="900" loading="lazy" alt="Página 1" />
@@ -209,6 +213,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=14"></script>
+    <script src="./script.js?v=15"></script>
   </body>
 </html>

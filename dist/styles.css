@@ -284,3 +284,13 @@ html:has(.media-dialog[open]) { overflow: hidden; }
 .gallery-controls button { width: 44px; height: 44px; border: 1px solid var(--line); background: var(--ink-soft); color: var(--paper); cursor: pointer; }
 .gallery-controls button:disabled { opacity: .45; cursor: default; }
 .gallery-position { min-width: 5ch; text-align: center; color: var(--muted); }
+
+.dialog-youtube { display: grid; gap: 8px; width: min(100%, 1100px, calc((100cqh - 44px) * 16 / 9)); text-align: center; }
+.dialog-youtube[hidden] { display: none; }
+.dialog-youtube iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.dialog-youtube a { justify-self: center; padding: 6px 12px; color: var(--accent); text-decoration: underline; }
+.media-dialog-youtube .dialog-inner { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 12px; padding: 48px clamp(16px, 5vw, 72px) 20px; }
+.media-dialog-youtube .dialog-inner::after { display: none; }
+.media-dialog-youtube .dialog-details { position: static; grid-area: 1 / 1; margin-right: 48px; }
+.media-dialog-youtube .dialog-details p:not([hidden]) { display: block; }
+.media-dialog-youtube .dialog-stage { grid-area: 2 / 1; }

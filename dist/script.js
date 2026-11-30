@@ -3,6 +3,8 @@ const dialogTitle = document.querySelector("#dialog-title");
 const dialogDescription = document.querySelector("#dialog-description");
 const dialogClose = document.querySelector(".dialog-close");
 const dialogVideo = document.querySelector(".dialog-video");
+const dialogYouTube = document.querySelector(".dialog-youtube");
+const youtubeFrame = dialogYouTube.querySelector("iframe");
 const dialogPlaceholder = document.querySelector(".dialog-placeholder");
 
 const gallery = document.querySelector(".dialog-gallery");
@@ -59,7 +61,10 @@ document.querySelectorAll("button.media-card").forEach((card) => {
     const isGallery = card.hasAttribute("data-gallery");
     gallery.hidden = !isGallery;
     dialog.classList.toggle("media-dialog-gallery", isGallery);
-    dialogPlaceholder.hidden = Boolean(videoUrl) || isGallery;
+    const youtubeId = card.dataset.youtube;
+    dialogYouTube.hidden = !youtubeId;
+    dialog.classList.toggle("media-dialog-youtube", Boolean(youtubeId));
+    dialogPlaceholder.hidden = Boolean(videoUrl || youtubeId) || isGallery;
     if (videoUrl) {
       const poster = card.querySelector(".media-poster");
       if (poster) dialogVideo.poster = poster.src;
@@ -67,6 +72,7 @@ document.querySelectorAll("button.media-card").forEach((card) => {
       dialogVideo.src = videoUrl;
     }
     dialog.showModal();
+    if (youtubeId) youtubeFrame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(youtubeId) + "?autoplay=1&playsinline=1";
     if (isGallery) {
       galleryPages.scrollLeft = 0;
       updateGalleryPage(0);
@@ -85,6 +91,7 @@ dialog.addEventListener("click", (event) => {
   if (event.target === dialog || event.target.matches(".dialog-inner, .dialog-stage")) dialog.close();
 });
 dialog.addEventListener("close", () => {
+  youtubeFrame.removeAttribute("src");
   dialogVideo.pause();
   dialogVideo.removeAttribute("src");
   dialogVideo.removeAttribute("poster");

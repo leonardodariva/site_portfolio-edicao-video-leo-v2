@@ -23,7 +23,7 @@
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenOldMincho-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=46" />
+    <link rel="stylesheet" href="./styles.css?v=48" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -51,7 +51,7 @@
             <span class="eyebrow"><i></i> Available for new projects</span>
             <span class="hero-location">映像 / PORTFOLIO 2026</span>
           </div>
-          <p class="hero-intro">Video editor · Motion designer · Graphic designer</p>
+          <p class="hero-intro">Video Editor · Videomaker · Motion Graphics</p>
           <h1 id="hero-title">Video editing<br /><span class="hero-accent">that makes a difference.</span></h1>
           <div class="hero-bottom">
             <p class="hero-summary">I turn your ideas into professional videos with rhythm, personality, and a visual style that fits your project.</p>
@@ -88,17 +88,17 @@
         </div>
       </section>
 
-      <section class="portfolio-section shell horizontal-section" aria-labelledby="long-title" hidden>
+      <section class="portfolio-section shell horizontal-section" aria-labelledby="long-title">
         <div class="section-heading">
           <div><span class="section-number">映像作品</span><h2 id="long-title">Long <span>Form</span></h2></div>
           <span class="format-label">FORMAT<br /><strong>16:9</strong></span>
         </div>
         <div class="media-grid media-grid-horizontal">
-          <button class="media-card media-card-horizontal tone-copper" type="button" aria-label="Open Long Form demo 01" data-title="Long Form 01" data-description="Widescreen demo 01 in 16:9 format.">
-            <span class="media-visual"><span class="horizontal-sun"></span><span class="media-word">A STORY<br />IN MOTION</span><span class="media-corner">16:9 / DEMO</span></span>
-            <span class="media-card-footer"><span>Demo / long form</span><span aria-hidden="true">▶</span></span>
+          <button class="media-card media-card-horizontal tone-reel" type="button" aria-label="Play Rafa Carraro · Doeu Doeu (Live)" data-title="Rafa Carraro · Doeu Doeu (Live)" data-description="Filmed and edited by Leonardo Dariva." data-youtube="3-xXrTwabjQ">
+            <span class="media-visual"><img class="media-poster" src="./assets/rafa-carraro-doeu-doeu.jpg" alt="" loading="lazy" /><span class="play-icon" aria-hidden="true">▶</span></span>
+            <span class="media-card-footer"><span>Rafa Carraro · Doeu Doeu (Live)</span><span aria-hidden="true">▶</span></span>
           </button>
-          <button class="media-card media-card-horizontal tone-blue" type="button" aria-label="Open Long Form demo 02" data-title="Long Form 02" data-description="Widescreen demo 02 in 16:9 format.">
+          <button class="media-card media-card-horizontal tone-blue" type="button" hidden aria-label="Open Long Form demo 02" data-title="Long Form 02" data-description="Widescreen demo 02 in 16:9 format.">
             <span class="media-visual"><span class="horizontal-bars"></span><span class="media-word">SLOW<br />BURN</span><span class="media-corner">16:9 / DEMO</span></span>
             <span class="media-card-footer"><span>Demo / long form</span><span aria-hidden="true">▶</span></span>
           </button>
@@ -189,6 +189,10 @@
         </div>
         <div class="dialog-stage">
           <video class="dialog-video" controls playsinline preload="metadata" aria-labelledby="dialog-title" hidden></video>
+          <div class="dialog-youtube" hidden>
+            <iframe title="Rafa Carraro · Doeu Doeu (Live)" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=3-xXrTwabjQ" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
           <div class="dialog-gallery" hidden>
             <div class="gallery-pages" tabindex="0" role="group" aria-label="Media kit pages">
               <img src="./assets/midia-kit-pagina-1.webp" width="1600" height="900" loading="lazy" alt="Page 1" />
@@ -209,6 +213,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=14"></script>
+    <script src="./script.js?v=15"></script>
   </body>
 </html>
