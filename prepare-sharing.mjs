@@ -1,7 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
-const siteUrl = process.env.SITE_URL || (vercelHost && `https://${vercelHost}`);
+const productionUrl = process.env.VERCEL_ENV === "production" && "https://ohnardo.vercel.app";
+const siteUrl = process.env.SITE_URL || productionUrl || (vercelHost && `https://${vercelHost}`);
 
 if (siteUrl) {
   const { origin } = new URL(siteUrl);
