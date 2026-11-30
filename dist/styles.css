@@ -31,7 +31,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--paper); background: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; overflow-x: hidden; isolation: isolate; cursor: default; }
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(0 0 0 / 96%), rgb(0 0 0 / 96%)), url("./assets/castelo-cerejeiras.webp") right center / cover no-repeat; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(0 0 0 / 94%), rgb(0 0 0 / 94%)), url("./assets/castelo-cerejeiras.webp") right center / cover no-repeat; }
 @media (orientation: portrait) {
   body::before { background-position: center, 82% center; }
 }
