@@ -23,7 +23,7 @@
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenKakuGothicNew-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/ZenOldMincho-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=41" />
+    <link rel="stylesheet" href="./styles.css?v=42" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -155,29 +155,20 @@
         <div class="contact-copy">
           <span class="section-number">START A CONVERSATION</span>
           <h2 id="contact-title"><span>Let’s bring</span><em>your idea to life.</em></h2>
-          <div class="contact-channels">
-            <h3 class="contact-prompt">Get in touch</h3>
-            <ul class="contact-links">
-              <li>
-                <a id="contact-email" href="mailto:ohnardosk@gmail.com"><span class="button-icon icon-mail-open" aria-hidden="true"></span><strong>Email</strong><span class="contact-handle">ohnardosk@gmail.com</span></a>
-                <button type="button" class="copy-email" data-copied="Email copied." data-failed="Select the address to copy it." hidden>Copy email</button>
-              </li>
-              <li><a href="https://www.instagram.com/leonardoodariva/"><span class="button-icon icon-instagram" aria-hidden="true"></span><strong>Instagram</strong><span class="contact-handle">@leonardoodariva</span></a></li>
-              <li><div class="contact-item"><span class="button-icon icon-chat" aria-hidden="true"></span><strong>Discord</strong><span class="contact-handle">@ohnardoo</span></div></li>
-              <li><a href="https://x.com/ohnardoo"><span class="button-icon icon-x" aria-hidden="true"></span><strong>X</strong><span class="contact-handle">@ohnardoo</span></a></li>
-            </ul>
-            <p class="copy-status" role="status"></p>
-          </div>
         </div>
-        <form class="contact-form" id="contact-form" name="contact" method="POST" action="/api/contact" aria-labelledby="contact-form-title">
-          <h3 class="contact-form-title" id="contact-form-title">Send me a message</h3>
-          <div hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></div>
-          <label>Your name<input name="name" maxlength="120" type="text" autocomplete="name" placeholder="What should I call you?" required /></label>
-          <label>Your email<input name="email" maxlength="254" type="email" autocomplete="email" placeholder="you@example.com" required /></label>
-          <label>About your project<textarea name="message" maxlength="3000" rows="4" placeholder="What would you like to create?" required></textarea></label>
-          <button class="button button-primary" type="submit">Send message <span class="button-icon icon-mail-open" aria-hidden="true"></span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-channels">
+          <h3 class="contact-prompt">Get in touch</h3>
+          <ul class="contact-links">
+            <li>
+              <a id="contact-email" href="mailto:ohnardosk@gmail.com"><span class="button-icon icon-mail-open" aria-hidden="true"></span><strong>Email</strong><span class="contact-handle">ohnardosk@gmail.com</span></a>
+              <button type="button" class="copy-email" data-copied="Email copied." data-failed="Select the address to copy it." hidden>Copy email</button>
+            </li>
+            <li><a href="https://www.instagram.com/leonardoodariva/"><span class="button-icon icon-instagram" aria-hidden="true"></span><strong>Instagram</strong><span class="contact-handle">@leonardoodariva</span></a></li>
+            <li><div class="contact-item"><span class="button-icon icon-chat" aria-hidden="true"></span><strong>Discord</strong><span class="contact-handle">@ohnardoo</span></div></li>
+            <li><a href="https://x.com/ohnardoo"><span class="button-icon icon-x" aria-hidden="true"></span><strong>X</strong><span class="contact-handle">@ohnardoo</span></a></li>
+          </ul>
+          <p class="copy-status" role="status"></p>
+        </div>
       </section>
     </main>
 
@@ -216,6 +207,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=13"></script>
+    <script src="./script.js?v=14"></script>
   </body>
 </html>
