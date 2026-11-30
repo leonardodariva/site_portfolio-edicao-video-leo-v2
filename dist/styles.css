@@ -46,9 +46,9 @@ a[href], button:not(:disabled) { cursor: pointer; }
 .site-header, .site-footer { padding-block: var(--section-content-gap); }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; position: relative; z-index: 4; }
 .brand { display: inline-flex; align-items: center; gap: 13px; letter-spacing: .08em; text-transform: uppercase; }
-.brand-mark { display: grid; place-items: center; width: 32px; height: 32px; color: var(--accent); border: 1px solid var(--accent); border-radius: 50%; font-family: var(--display); font-size: 15px; letter-spacing: .01em; }
+.brand-mark { display: block; flex: 0 0 36px; object-fit: contain; }
 .brand-copy { font-size: 13px; line-height: 1.15; font-weight: 700; }
-.brand-copy span { display: block; color: var(--muted); font-family: var(--serif); font-size: 11px; font-weight: 400; letter-spacing: .1em; margin-top: 3px; text-transform: none; }
+.brand-copy span { display: block; color: var(--muted); font-family: var(--display); font-size: 14px; font-weight: 400; letter-spacing: .1em; margin-top: 3px; text-transform: uppercase; }
 .main-nav { display: flex; gap: 30px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; }
 .main-nav a { font-weight: 700; transition: color .25s ease; }
 .main-nav a:hover, .main-nav a:focus-visible { color: var(--paper); }
