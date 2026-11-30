@@ -169,13 +169,12 @@
             <p class="copy-status" role="status"></p>
           </div>
         </div>
-        <form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="contact-form-title">
+        <form class="contact-form" id="contact-form" name="contact" method="POST" action="/api/contact" aria-labelledby="contact-form-title">
           <h3 class="contact-form-title" id="contact-form-title">Envie uma mensagem</h3>
-          <input type="hidden" name="form-name" value="contact" />
           <div hidden><label>Deixe este campo vazio <input name="bot-field" tabindex="-1" autocomplete="off" /></label></div>
-          <label>Seu nome<input name="name" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required /></label>
-          <label>Seu e-mail<input name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required /></label>
-          <label>Sobre o projeto<textarea name="message" rows="4" placeholder="O que você gostaria de criar?" required></textarea></label>
+          <label>Seu nome<input name="name" maxlength="120" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required /></label>
+          <label>Seu e-mail<input name="email" maxlength="254" type="email" autocomplete="email" placeholder="voce@exemplo.com" required /></label>
+          <label>Sobre o projeto<textarea name="message" maxlength="3000" rows="4" placeholder="O que você gostaria de criar?" required></textarea></label>
           <button class="button button-primary" type="submit">Enviar mensagem <span class="button-icon icon-mail-open" aria-hidden="true"></span></button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -217,6 +216,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js?v=12"></script>
+    <script src="./script.js?v=13"></script>
   </body>
 </html>

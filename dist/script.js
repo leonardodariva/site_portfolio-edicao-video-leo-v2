@@ -132,7 +132,7 @@ contactForm.addEventListener("submit", async (event) => {
   contactStatus.textContent = contactMessages.sending;
 
   try {
-    const response = await fetch("/", {
+    const response = await fetch(contactForm.action, {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: data,

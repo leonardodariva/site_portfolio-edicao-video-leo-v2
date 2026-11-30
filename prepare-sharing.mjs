@@ -1,7 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-if (process.env.URL) {
-  const { origin } = new URL(process.env.URL);
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+const siteUrl = process.env.SITE_URL || (vercelHost && `https://${vercelHost}`);
+
+if (siteUrl) {
+  const { origin } = new URL(siteUrl);
   for (const page of ["index.html", "en.html"]) {
     const file = new URL(`./dist/${page}`, import.meta.url);
     const html = await readFile(file, "utf8");
