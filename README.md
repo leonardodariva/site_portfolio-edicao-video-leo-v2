@@ -16,7 +16,7 @@ Depois abra `http://localhost:3000`.
 
 1. Publique `dist/` como site estático.
 2. Os vídeos curtos apresentam as edições de Inês Regiane, Exclusive, PowerGo e Recigo. A seção de vídeos longos inclui uma apresentação ao vivo de Rafa Carraro, incorporada do YouTube. A seção de design gráfico inclui o mídia kit de Ícaro e Vitória. As demonstrações ficam ocultas. Ao adicionar um trabalho real, retire `hidden` do card correspondente e, para vídeos longos, da seção, nas duas páginas. Oculte os cards de demonstração que sobrarem e preserve as proporções 9:16, 16:9 e 1:1.
-3. O painel de contato reúne e-mail, Instagram, Discord e X. O botão de copiar e-mail usa a área de transferência do navegador.
+3. O painel de contato reúne e-mail, Discord e X. O botão de copiar e-mail usa a área de transferência do navegador.
 4. Mantenha `assets/castelo-cerejeiras.webp` como fundo fixo do site ou troque por um asset próprio com direitos de uso.
 
 Os cards demonstrativos estão identificados como demo e não afirmam clientes, métricas ou credenciais.
